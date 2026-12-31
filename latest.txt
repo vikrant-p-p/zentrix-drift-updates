@@ -1,7 +1,7 @@
 zentrix-update 1
-version 14
-file update-14.zxp
-size 3570178
-note Updates over the web
-sha256 933e3ac50b8b2b5603f5316599ca3174bb5ac49a24700ce7aff2a9ee9981400b
-sig 9c21b6e7814e05b4f1c417ca6ed05bd75fb053f618a69e3addb0db5392991b0b6f8da405679bc5d53c0742a4b14b6c214fe98c4079374f165483fd53cc6aaaa1
+version 15
+file update-15.zxp
+size 3581003
+note Quicker menus, daily goals and a chest
+sha256 85acd13f44ae41c16c82b6d09bedb9ed08cf07b2b6139e88c7e874fb739be33f
+sig eb3d09e7033fcdc6d159c28d77a1ee1e08410bde02b801121e7bc9ee1e0292306d9fc452470ec5b9fceb92a4f701bbfa781756c625cdf2f6980b14819e6e689a
