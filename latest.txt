@@ -1,7 +1,7 @@
 zentrix-update 1
-version 16
-file update-16.zxp
-size 3578969
-note A calmer front page
-sha256 36bf4249536597fe299143b3ff35380f2897ea9d5e5c72f328833dc1d60c6194
-sig b81d15cb3d10251f483e706cb67fc1623728f4b0e262f97e6807d763e21a11bcfb94610f36e92a4da028358cf2a0b47d20f52fd84d29ffdfa339a97e18a75884
+version 17
+file update-17.zxp
+size 3689835
+note A test track, a long road to study down, log time from anywhere, and a lot of new paint and parts
+sha256 3f0387a9f625dd8e6a4df9424d1a2c4b9d854819d79e0de1cb8e1c08b32f3469
+sig 535182b2480d3f34e9197650a01dbaa41785957a789c6d8f51e1da6663874235854d989dd3cb63e04ce38311ae72bbd4baaae84720f006b3120a28cd57a3d07f
