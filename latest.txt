@@ -1,7 +1,7 @@
 zentrix-update 1
-version 20
-file update-20.zxp
-size 3852418
-note One room for all, a new map race, a bigger overlay
-sha256 b2da83c4fb0bbbb71da1d5b16795ec4bb062065750c28524895c594e24df5d7f
-sig e0f1399c1bbe9744ef6491c126206369b01177c194fdd2c25e84dfbaac817e6f5410d0acf0d10f42788c9726c486e5285e69011adbb1982ee2b5d6178e8d8d9c
+version 21
+file update-21.zxp
+size 3853424
+note Rivals have real names, and all start at zero again
+sha256 fdfa0ffac98500ae18bddcb10189449dd4fe19b71e7b7cb8430693be54664f5b
+sig c80d6c9576de8f6a0bdd0da43cf1af86132cb8bea404860a51e0814963008f194d4842e86a90a2f4f42764a71ac7a211ca70e03f150df9eba15ab17c25dcb101
