@@ -1,7 +1,7 @@
 zentrix-update 1
-version 19
-file update-19.zxp
-size 3802531
-note 8 new cars, real engine sounds, the barn, cleaner pages.
-sha256 741dc20ffd4929d0086bd709677adebecad74a8109c81a09129b52d3980f6f22
-sig b301d0e204a5831b5dafe4cc398046de876144965b0491ed4533213b9340983f7fa8c644f8fae34539e04f74742e92bd2fefc4143222c090fcf68c80b049e11c
+version 20
+file update-20.zxp
+size 3852418
+note One room for all, a new map race, a bigger overlay
+sha256 b2da83c4fb0bbbb71da1d5b16795ec4bb062065750c28524895c594e24df5d7f
+sig e0f1399c1bbe9744ef6491c126206369b01177c194fdd2c25e84dfbaac817e6f5410d0acf0d10f42788c9726c486e5285e69011adbb1982ee2b5d6178e8d8d9c
