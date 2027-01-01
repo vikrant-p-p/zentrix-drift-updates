@@ -1,7 +1,7 @@
 zentrix-update 1
-version 22
-file update-22.zxp
-size 3854899
-note Updates work on more networks and go in by themselves
-sha256 38d9a2898d97c4cc1db1a362004a10310ba2e2ef34c1f096f0018dc4e155679a
-sig 27afcb0ee15cf9bfc2b4cc9b60871d778f6b2deb0be8ccd3ed2f4a3166f423157a9b48a50acb2962a142445f2f5e73204025fdd146483a070658bcab6cb0af2a
+version 23
+file update-23.zxp
+size 3856947
+note Updates no longer get stuck
+sha256 a3798a878b514be8f9dcea348206bd3426046c9c64c2f6c0e65c96ef8efb90fa
+sig 467232d289066196ffc46d828a7617e77b01ff1047ae4d29a9ebf543089178086e8953fbb2d64f74bc18bddb52714a5093bf8ab9bf6aac10ffd756c1fd0b9f75
