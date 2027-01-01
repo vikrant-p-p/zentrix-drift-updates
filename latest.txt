@@ -1,7 +1,7 @@
 zentrix-update 1
-version 18
-file update-18.zxp
-size 3743556
-note Friends page, duels, your own topics, new look.
-sha256 0917d09979225d07b5098e6fa1f7e28835a72a0ec96b42d8b2482cae60633553
-sig aebd688479c3ada7ed9b16acbfef8359b4dc1671b7ad2355ce328b380182ef74d48dcb3032a70a422eb58a47909e42b61e409032b25484799fae6676d5c499a2
+version 19
+file update-19.zxp
+size 3802531
+note 8 new cars, real engine sounds, the barn, cleaner pages.
+sha256 741dc20ffd4929d0086bd709677adebecad74a8109c81a09129b52d3980f6f22
+sig b301d0e204a5831b5dafe4cc398046de876144965b0491ed4533213b9340983f7fa8c644f8fae34539e04f74742e92bd2fefc4143222c090fcf68c80b049e11c
