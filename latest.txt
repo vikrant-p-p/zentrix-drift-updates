@@ -1,7 +1,7 @@
 zentrix-update 1
-version 17
-file update-17.zxp
-size 3689835
-note A test track, a long road to study down, log time from anywhere, and a lot of new paint and parts
-sha256 3f0387a9f625dd8e6a4df9424d1a2c4b9d854819d79e0de1cb8e1c08b32f3469
-sig 535182b2480d3f34e9197650a01dbaa41785957a789c6d8f51e1da6663874235854d989dd3cb63e04ce38311ae72bbd4baaae84720f006b3120a28cd57a3d07f
+version 18
+file update-18.zxp
+size 3743556
+note Friends page, duels, your own topics, new look.
+sha256 0917d09979225d07b5098e6fa1f7e28835a72a0ec96b42d8b2482cae60633553
+sig aebd688479c3ada7ed9b16acbfef8359b4dc1671b7ad2355ce328b380182ef74d48dcb3032a70a422eb58a47909e42b61e409032b25484799fae6676d5c499a2
